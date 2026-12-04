@@ -6,9 +6,9 @@
       "sha256": "4696ca07cc0a833f26d4ddbce7ac8cfff023b744da7ba26b761449b85f7ff8cb"
     },
     "DG": {
-      "ver": "2026.3.0.1",
-      "archive": "https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1.tar.gz",
-      "sha256": "58b6a60b791f4e59bb27ec92ed4b09815a72c54862a456749b9633ae687957b7"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1.tar.gz",
+      "sha256": "84ec5c6425f6e860294f278c6409b0aad3abb190d1ab563b0c5a83b999983c27"
     },
     "DS": {
       "ver": "2026.1.3.2",
@@ -41,9 +41,9 @@
       "sha256": "83f64231ac3032a4526a810aead197e87976e09558471bf9c940a1b8a6bab4bc"
     },
     "PS": {
-      "ver": "2026.3.0.1",
-      "archive": "https://download.jetbrains.com/webide/PhpStorm-2026.3.0.1.tar.gz",
-      "sha256": "0522ec67587c289142c08c5130af4041ace6524cc3ed81c3133ff84010710547"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.tar.gz",
+      "sha256": "4529210ca070c3f6c94a58a3a922b5c41aad7f0e85e4a1a5fb9c5bb580a7b570"
     },
     "RD": {
       "ver": "2026.3.0.2",
@@ -51,9 +51,9 @@
       "sha256": "d3e843135970d48c58033690229bf5965497ab5b1e11bac1b9e70743232203b7"
     },
     "RM": {
-      "ver": "2026.3.0.1",
-      "archive": "https://download.jetbrains.com/ruby/RubyMine-2026.3.0.1.tar.gz",
-      "sha256": "cfdb4fa09c4be6ba64b4acfa6a61a25a0b70ab986dc729dbb89eef8d7a065421"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/ruby/RubyMine-2026.3.1.tar.gz",
+      "sha256": "e57a9b824b7876ff80024355ff3165c535440647ca3cc25692515fd8573327a1"
     },
     "TBA": {
       "ver": "3.10",
