@@ -1,9 +1,9 @@
 {
   "stable": {
     "CL": {
-      "ver": "2026.3.0.3",
-      "archive": "https://download.jetbrains.com/cpp/CLion-2026.3.0.3.tar.gz",
-      "sha256": "4696ca07cc0a833f26d4ddbce7ac8cfff023b744da7ba26b761449b85f7ff8cb"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/cpp/CLion-2026.3.1.tar.gz",
+      "sha256": "bb85bf190632372e4f7ad9f4addd71d9c952b35d0c2e84231d3782f3bdbcd114"
     },
     "DG": {
       "ver": "2026.3.1",
@@ -16,9 +16,9 @@
       "sha256": "651a8ff40cac44e6f03e257629258d4e484bf1eba58c0c0c82edb9d0e3812760"
     },
     "GO": {
-      "ver": "2026.3.0.1",
-      "archive": "https://download.jetbrains.com/go/goland-2026.3.0.1.tar.gz",
-      "sha256": "69a4c31fc570b5054e2b848117ca4fd279a8014a1c8550a5a065996ab3964e35"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/go/goland-2026.3.1.tar.gz",
+      "sha256": "afdb9cbb37e67cf234ff54f202dde6c575590466bc75e9ecdaf16e6d72a460dd"
     },
     "IIC": {
       "ver": "2025.3",
@@ -36,9 +36,9 @@
       "sha256": "1267eb27e4de59338c77a022471e2968802935456939e6762bca16043a30d276"
     },
     "PCP": {
-      "ver": "2026.3.0.2",
-      "archive": "https://download.jetbrains.com/python/pycharm-2026.3.0.2.tar.gz",
-      "sha256": "83f64231ac3032a4526a810aead197e87976e09558471bf9c940a1b8a6bab4bc"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/python/pycharm-2026.3.1.tar.gz",
+      "sha256": "7f752e01cb46f2d62849379ba297b59254defd13ed092ba038e30696c10a6fc4"
     },
     "PS": {
       "ver": "2026.3.1",
@@ -46,9 +46,9 @@
       "sha256": "4529210ca070c3f6c94a58a3a922b5c41aad7f0e85e4a1a5fb9c5bb580a7b570"
     },
     "RD": {
-      "ver": "2026.3.0.2",
-      "archive": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.0.2.tar.gz",
-      "sha256": "d3e843135970d48c58033690229bf5965497ab5b1e11bac1b9e70743232203b7"
+      "ver": "2026.3.1",
+      "archive": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.1.tar.gz",
+      "sha256": "2109cb6526e951fafd581f94ca5a1409f58623d52160fac77b3b86a19d8731f2"
     },
     "RM": {
       "ver": "2026.3.1",
