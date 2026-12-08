@@ -98,9 +98,9 @@
       "sha256": "1eb8f19b6933eda6fee5b35c2821029bdedffdad1df364754e1e9b88e2ef4cfc"
     },
     "MPS": {
-      "ver": "262.11879.672",
-      "archive": "https://download.jetbrains.com/mps/2026.2/MPS-2026.2-RC2.tar.gz",
-      "sha256": "3aba13caf75a6de776b1875ad2173fc99bf5eb3c5131b17baa93f6e6f6966595"
+      "ver": "263.8311.528",
+      "archive": "https://download.jetbrains.com/mps/2026.3/MPS-2026.3-EAP1.tar.gz",
+      "sha256": "957cb1131563a35d8a80fe155a302b4a1da25ae70bfc45ad1a438382b441049c"
     },
     "PCP": {
       "ver": "263.7307.50",
