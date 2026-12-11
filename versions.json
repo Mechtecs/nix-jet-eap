@@ -93,9 +93,9 @@
       "sha256": "713ebeb0b2ada110ed19a79cb2fb03bc790a0ec02fe6c4ba1fcfce4d4f0a4d18"
     },
     "IIU": {
-      "ver": "263.8311.30",
-      "archive": "https://download.jetbrains.com/idea/idea-263.8311.30.tar.gz",
-      "sha256": "1eb8f19b6933eda6fee5b35c2821029bdedffdad1df364754e1e9b88e2ef4cfc"
+      "ver": "263.9005.22",
+      "archive": "https://download.jetbrains.com/idea/idea-263.9005.22.tar.gz",
+      "sha256": "6682c7822040da5d2a6d53d0601205bc4870b40bf1e0ff93902268e5e535aa4c"
     },
     "MPS": {
       "ver": "263.8311.528",
@@ -108,9 +108,9 @@
       "sha256": "28d378987644579d2f4ceac9283a35a08f92bce27537d1dd821f312c23ea46aa"
     },
     "PS": {
-      "ver": "263.8311.42",
-      "archive": "https://download.jetbrains.com/webide/PhpStorm-263.8311.42.tar.gz",
-      "sha256": "9bad3bcdb1800428e5eab90fab5b1de0a2cc796026edbb6a73a9bcabdb3f8abb"
+      "ver": "263.9005.32",
+      "archive": "https://download.jetbrains.com/webide/PhpStorm-263.9005.32.tar.gz",
+      "sha256": "813fdf6bf69a6d9adbba4ad0adbc00556dfa0426fcf52c82899d2eec544449fd"
     },
     "RD": {
       "ver": "263.7307.100",
@@ -118,9 +118,9 @@
       "sha256": "96eeb0614bac07bf37cb53751f6bf0f65242b27848d3cc1e002a6f8915b94211"
     },
     "RM": {
-      "ver": "263.8311.31",
-      "archive": "https://download.jetbrains.com/ruby/RubyMine-263.8311.31.tar.gz",
-      "sha256": "c5997854045faa06c1eb03ef97ab2f0a5aa9b8dc8cdc3c7be4fd804ed1a4e12c"
+      "ver": "263.9005.26",
+      "archive": "https://download.jetbrains.com/ruby/RubyMine-263.9005.26.tar.gz",
+      "sha256": "248bcf32064a39c62580d0bf2dc1694fdfa82e405f111e6b41a1dc363432f8d3"
     },
     "TBA": {
       "ver": "3.10.0.89820",
