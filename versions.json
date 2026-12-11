@@ -128,9 +128,9 @@
       "sha256": "637c25ad27b622c7354343181bb5d9fa2264aaac9ea5e629b6f5dec972260019"
     },
     "WS": {
-      "ver": "263.8311.23",
-      "archive": "https://download.jetbrains.com/webstorm/WebStorm-263.8311.23.tar.gz",
-      "sha256": "303f8e13d5dfd32e921fc02394d3e91c8396d65383fc072e0002d6cc794d1308"
+      "ver": "263.9005.33",
+      "archive": "https://download.jetbrains.com/webstorm/WebStorm-263.9005.33.tar.gz",
+      "sha256": "b2e821a332dd390a4403343e42993984b28499c18fe25d270ae53b365f56a53e"
     }
   }
 }
