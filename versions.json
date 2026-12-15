@@ -56,9 +56,9 @@
       "sha256": "e57a9b824b7876ff80024355ff3165c535440647ca3cc25692515fd8573327a1"
     },
     "TBA": {
-      "ver": "3.10",
-      "archive": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010.tar.gz",
-      "sha256": "fd16b9cd331ca16889ab867c064e896856d42642b1e7ac11a52d27121bb4e9c1"
+      "ver": "3.10.1",
+      "archive": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.tar.gz",
+      "sha256": "dfeb91f2ac63c2aa660fc0cf8d6a815006a978b3ad2ea43473f5a89ce0d6f734"
     },
     "WS": {
       "ver": "2026.3.1",
