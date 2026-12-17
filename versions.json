@@ -1,24 +1,24 @@
 {
   "stable": {
     "CL": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/cpp/CLion-2026.3.1.tar.gz",
-      "sha256": "bb85bf190632372e4f7ad9f4addd71d9c952b35d0c2e84231d3782f3bdbcd114"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/cpp/CLion-2026.3.2.tar.gz",
+      "sha256": "9e9217819580b50eb3deeb322c8a03d23657666991225815033781020c5df4b4"
     },
     "DG": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1.tar.gz",
-      "sha256": "84ec5c6425f6e860294f278c6409b0aad3abb190d1ab563b0c5a83b999983c27"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/datagrip/datagrip-2026.3.2.tar.gz",
+      "sha256": "05adb727a8e8fc0ed746c0e2991500bc32ef28d526a0501810ae84d8f23e993e"
     },
     "DS": {
-      "ver": "2026.1.3.2",
-      "archive": "https://download.jetbrains.com/python/dataspell-2026.1.3.2.tar.gz",
-      "sha256": "651a8ff40cac44e6f03e257629258d4e484bf1eba58c0c0c82edb9d0e3812760"
+      "ver": "2026.1.3.3",
+      "archive": "https://download.jetbrains.com/python/dataspell-2026.1.3.3.tar.gz",
+      "sha256": "b1825ea744194eef1c550e3de1ea19647c95b41fa871e0c7aeea7cec939fad66"
     },
     "GO": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/go/goland-2026.3.1.tar.gz",
-      "sha256": "afdb9cbb37e67cf234ff54f202dde6c575590466bc75e9ecdaf16e6d72a460dd"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/go/goland-2026.3.2.tar.gz",
+      "sha256": "49be0de619168c00f5530cfa31f99c757e16d4344df9fbfb4c1cdc649901a3d3"
     },
     "IIC": {
       "ver": "2025.3",
@@ -26,9 +26,9 @@
       "sha256": "13f4174ba16c1cef04871cb261433536d002586c269a809392c20ee3f94959f5"
     },
     "IIU": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/idea/idea-2026.3.1.tar.gz",
-      "sha256": "4c7d26bd9241e188f6a419c22d22ce08510fd0a769489573626987bed15ea4f5"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/idea/idea-2026.3.2.tar.gz",
+      "sha256": "c19461659dc07ec581cb4e43b8ad1849a4242bd90b574395187748cc1e879070"
     },
     "MPS": {
       "ver": "2026.2.1",
@@ -36,24 +36,24 @@
       "sha256": "1267eb27e4de59338c77a022471e2968802935456939e6762bca16043a30d276"
     },
     "PCP": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/python/pycharm-2026.3.1.tar.gz",
-      "sha256": "7f752e01cb46f2d62849379ba297b59254defd13ed092ba038e30696c10a6fc4"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/python/pycharm-2026.3.2.tar.gz",
+      "sha256": "966ab369e6426ec9e25c05586b3e85e306ee0281bf9e3b842fecd1a261594ffb"
     },
     "PS": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.tar.gz",
-      "sha256": "4529210ca070c3f6c94a58a3a922b5c41aad7f0e85e4a1a5fb9c5bb580a7b570"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/webide/PhpStorm-2026.3.2.tar.gz",
+      "sha256": "d6ef646c13feda6291f8e10dc4fd9126951c1a661063191bc66cf18913cfa3ed"
     },
     "RD": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.1.tar.gz",
-      "sha256": "2109cb6526e951fafd581f94ca5a1409f58623d52160fac77b3b86a19d8731f2"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.2.tar.gz",
+      "sha256": "d90118f561454c6d3a581940b63c0a1df38bccc3b4f8918317f30873fda2e361"
     },
     "RM": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/ruby/RubyMine-2026.3.1.tar.gz",
-      "sha256": "e57a9b824b7876ff80024355ff3165c535440647ca3cc25692515fd8573327a1"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.tar.gz",
+      "sha256": "6f5ea2b3c3863d823bc18ba5378487b5bb74c28a827a254ba43c78106149834d"
     },
     "TBA": {
       "ver": "3.10.1",
@@ -61,9 +61,9 @@
       "sha256": "dfeb91f2ac63c2aa660fc0cf8d6a815006a978b3ad2ea43473f5a89ce0d6f734"
     },
     "WS": {
-      "ver": "2026.3.1",
-      "archive": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.tar.gz",
-      "sha256": "5e71f928b8606196569fa94388dccc5e8b8ac0b61b534473b8ce17ef775e5db1"
+      "ver": "2026.3.2",
+      "archive": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.tar.gz",
+      "sha256": "3ae3dd587adba8f1c40f234dec92c6014648ad5b6fda2edbbaf83b653e2c7e99"
     }
   },
   "eap": {
