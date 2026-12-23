@@ -1,9 +1,9 @@
 {
   "stable": {
     "CL": {
-      "ver": "2026.3.2",
-      "archive": "https://download.jetbrains.com/cpp/CLion-2026.3.2.tar.gz",
-      "sha256": "9e9217819580b50eb3deeb322c8a03d23657666991225815033781020c5df4b4"
+      "ver": "2026.3.2.1",
+      "archive": "https://download.jetbrains.com/cpp/CLion-2026.3.2.1.tar.gz",
+      "sha256": "5d49fcf318a7fe14c07bb823453baa72c9fc462aa480a10580522957de171650"
     },
     "DG": {
       "ver": "2026.3.2",
@@ -51,9 +51,9 @@
       "sha256": "d90118f561454c6d3a581940b63c0a1df38bccc3b4f8918317f30873fda2e361"
     },
     "RM": {
-      "ver": "2026.3.2",
-      "archive": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.tar.gz",
-      "sha256": "6f5ea2b3c3863d823bc18ba5378487b5bb74c28a827a254ba43c78106149834d"
+      "ver": "2026.3.2.1",
+      "archive": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.1.tar.gz",
+      "sha256": "0b2e8bbfaa134e8b7d56b585a3ffe1f52c5e0582c680b3e77901e2890bb92c4f"
     },
     "TBA": {
       "ver": "3.10.1",
